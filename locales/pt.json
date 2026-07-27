@@ -1,0 +1,255 @@
+{
+  "meta": { "short": "PT", "name": "Português" },
+  "nav": {
+    "home": "Início", "about": "Sobre", "gameplay": "Jogabilidade", "features": "Recursos",
+    "gallery": "Galeria", "characters": "Personagens", "locations": "Cenários",
+    "faq": "Perguntas", "reviews": "Avaliações", "contact": "Contato", "cta": "Jogar Agora"
+  },
+  "hero": {
+    "eyebrow": "Uma corrida animada e gratuita",
+    "title_pre": "Uma pintinha corajosa.", "title_em": "Uma estrada sem fim.", "title_post": "",
+    "subtitle": "Corra, desvie e pule por seis mundos coloridos e cheios de placas como Road Chick, coletando ovos dourados e desviando de tratores, patos e algum carrinho de mão desgovernado.",
+    "cta_primary": "Começar a Correr", "cta_secondary": "Ver Jogabilidade",
+    "stat1_num": "6", "stat1_label": "Mundos para explorar",
+    "stat2_num": "12+", "stat2_label": "Penas de diversão",
+    "stat3_num": "0", "stat3_label": "Custo para jogar"
+  },
+  "about": {
+    "eyebrow": "A história", "title": "Conheça a ave mais corajosa da estrada",
+    "subtitle": "Road Chick começou como a pintinha mais fraquinha do galinheiro, aquela que nunca ficava parada. Agora corre por fazendas, mercados e montanhas atrás de uma única coisa: o próximo ovo dourado no horizonte.",
+    "row1_title": "Um galinheiro com grandes sonhos",
+    "row1_body": "Toda manhã, Road Chick observa os caminhões de entrega passarem e sonha com o que existe além da cerca. Um portão mal fechado depois, ela sai correndo — e não olha para trás.",
+    "row1_li1": "Mundo animado feito à mão, nenhuma estrada é igual à outra",
+    "row1_li2": "Um elenco colorido de vizinhos, rivais e ajudantes",
+    "row1_li3": "Feito para sessões rápidas, engraçadas e de bem-estar",
+    "row2_title": "Ovos dourados, física engraçada",
+    "row2_body": "Road Chick cambaleia, tropeça e bate as asas pelos obstáculos com uma animação propositalmente exagerada — porque cair sempre deveria ser engraçado.",
+    "row2_li1": "Movimento animado saltitante e exagerado",
+    "row2_li2": "Ovos dourados escondidos em cada caminho secundário",
+    "row2_li3": "Novas surpresas quanto mais longe você correr"
+  },
+  "gameplay": {
+    "eyebrow": "Como se joga", "title": "Fácil de aprender, difícil de largar",
+    "subtitle": "Um dedo, uma pintinha, uma estrada sem fim. Road Chick foi feito para sessões curtas que, sem perceber como, sempre viram mais cinco.",
+    "row1_title": "Toque, pule, desvie",
+    "row1_body": "Um único toque faz Road Chick pular; deslize para a esquerda ou direita para trocar de faixa. Essa é a regra inteira — o resto é ritmo e coragem.",
+    "row1_li1": "Controles com um dedo, ajustados para celular e tablet",
+    "row1_li2": "Ritmo que acelera quanto mais você avança",
+    "row1_li3": "Reinício instantâneo — sem carregamento, sem espera",
+    "row2_title": "Estradas que sempre surpreendem",
+    "row2_body": "Cada faixa é desenhada à mão, não sorteada aleatoriamente, então cada mundo tem sua própria personalidade — das faixas tranquilas da fazenda ao caos das curvas de montanha.",
+    "row2_li1": "Seis mundos distintos com dificuldade crescente",
+    "row2_li2": "Faixa de desafio diário com traçado novo todos os dias",
+    "row2_li3": "Conjuntos de penas cosméticos para desbloquear jogando"
+  },
+  "features": {
+    "eyebrow": "Por que sempre voltam", "title": "Doze motivos para cair na estrada",
+    "subtitle": "Cada recurso gira em torno de uma ideia: um jogo que você pode jogar por trinta segundos ou trinta minutos e sempre sair sorrindo.",
+    "items": [
+      { "tag": "01", "title": "Sessões Rápidas", "body": "Cada corrida cabe numa pausa para o café: começa, corre, termina." },
+      { "tag": "02", "title": "Controles Simples", "body": "Um dedo, dois movimentos: pular e desviar. Não há mais nada para aprender." },
+      { "tag": "03", "title": "Física Engraçada", "body": "Tropeços exagerados e aterrissagens elásticas, pensados só para arrancar risadas." },
+      { "tag": "04", "title": "Animação Fofa", "body": "Movimento animado com timing cuidadoso em cada pena e saco de ração." },
+      { "tag": "05", "title": "Pronto Offline", "body": "Sem sinal na estrada rural? Road Chick continua correndo do mesmo jeito." },
+      { "tag": "06", "title": "Personagens Únicos", "body": "Seis personalidades do quintal, cada uma com suas próprias peripécias." },
+      { "tag": "07", "title": "Desafios Diários", "body": "Um traçado novo, feito à mão, aparece todos os dias." },
+      { "tag": "08", "title": "Arte Encantadora", "body": "Mundos acolhedores em estilo storybook, com identidade original e coerente." },
+      { "tag": "09", "title": "Estradas Dinâmicas", "body": "Os padrões de tráfego mudam durante a corrida, então nenhuma partida é igual." },
+      { "tag": "10", "title": "Cosméticos Desbloqueáveis", "body": "Colete ovos dourados para vestir Road Chick com novos estilos de penas." },
+      { "tag": "11", "title": "Leve", "body": "Um download pequeno que roda bem até em aparelhos mais simples." },
+      { "tag": "12", "title": "Funciona em Qualquer Lugar", "body": "Celular, tablet ou navegador de computador — continue exatamente de onde parou." }
+    ]
+  },
+  "characters": {
+    "eyebrow": "Conheça o elenco", "title": "O melhor do quintal",
+    "subtitle": "Road Chick não corre sozinha — todo o quintal tem uma opinião sobre sua fuga.",
+    "items": [
+      { "id": "road-chick", "name": "Road Chick", "role": "A Heroína", "bio": "Pequena, destemida e alérgica a ficar parada. Road Chick prefere correr rumo ao desconhecido a passar mais um dia ciscando o mesmo pedaço de terra." },
+      { "id": "crazy-rooster", "name": "Galo Maluco", "role": "O Rival", "bio": "Estava convencido de ser a ave mais rápida do galinheiro até Road Chick provar o contrário. Agora aparece em toda estrada, decidido a uma revanche." },
+      { "id": "sleepy-duck", "name": "Pato Sonolento", "role": "O Obstáculo", "bio": "Tira um cochilo no meio da estrada, do mercado, da ponte — francamente, em qualquer lugar. Contornar Pato Sonolento sem acordá-lo exige muita habilidade." },
+      { "id": "old-farmer", "name": "Fazendeiro Velho", "role": "O Mentor", "bio": "Viu toda galinha chegar e partir por quarenta anos e secretamente torce pelas que se arriscam. Deixa atalhos que só os mais atentos encontram." },
+      { "id": "delivery-pig", "name": "Porco Entregador", "role": "O Perigo", "bio": "Carrega caixas de mercado em mercado em alta velocidade e nunca olha para onde vai. Se uma caixa cair, é bem na estrada que ela vai parar." },
+      { "id": "traffic-cat", "name": "Gato do Trânsito", "role": "A Coringa", "bio": "Se autodeclarou guarda de trânsito lá do poste da cerca e não cumpre absolutamente nenhuma das próprias regras." }
+    ]
+  },
+  "locations": {
+    "eyebrow": "Seis estradas, seis mundos", "title": "Para onde a corrida te leva",
+    "subtitle": "Do campo tranquilo às curvas de montanha, cada mundo aumenta a aposta e muda o cenário.",
+    "items": [
+      { "id": "sunny-farm", "name": "Fazenda Ensolarada", "body": "Faixas largas, tratores lentos e ovos dourados fáceis — a corrida de aquecimento perfeita.", "difficulty": 1, "difficultyLabel": "Dificuldade 1 de 5" },
+      { "id": "busy-market", "name": "Mercado Agitado", "body": "Caixas, carrinhos e Porco Entregador por toda parte. Desvie com cuidado ou vai acabar usando um legume.", "difficulty": 2, "difficultyLabel": "Dificuldade 2 de 5" },
+      { "id": "old-village", "name": "Vila Antiga", "body": "Ruelas estreitas de paralelepípedo, arcos baixos e vizinhos que realmente não deveriam estar na rua.", "difficulty": 3, "difficultyLabel": "Dificuldade 3 de 5" },
+      { "id": "country-highway", "name": "Estrada Rural", "body": "Trânsito mais rápido, vistas mais longas e Galo Maluco aparecendo bem na hora certa.", "difficulty": 3, "difficultyLabel": "Dificuldade 3 de 5" },
+      { "id": "forest-road", "name": "Estrada da Floresta", "body": "Luz mosqueada, curvas repentinas e raízes que parecem se mexer quando você não está olhando.", "difficulty": 4, "difficultyLabel": "Dificuldade 4 de 5" },
+      { "id": "mountain-route", "name": "Rota da Montanha", "body": "Curvas fechadas, ar rarefeito e a estrada mais rápida do jogo. Só as pintinhas mais corajosas terminam essa.", "difficulty": 5, "difficultyLabel": "Dificuldade 5 de 5" }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Uma espiada na estrada", "title": "Arte original em cada cena",
+    "subtitle": "Nada de fotos de banco de imagens ou espaços reservados — cada cena é ilustrada à mão para o mundo de Road Chick.",
+    "captions": [
+      "Corrida matinal pela Fazenda Ensolarada", "Desviando das caixas no Mercado Agitado", "A ruela estreita da Vila Antiga",
+      "Estrada Rural a toda velocidade", "Atalhos mosqueados da Estrada da Floresta", "A última curva da Rota da Montanha",
+      "Um esconderijo de ovos dourados à beira do caminho", "Galo Maluco em plena revanche", "A entrega derramada de Porco Entregador"
+    ],
+    "device_eyebrow": "A mesma corrida, em qualquer tela",
+    "device_body": "Road Chick se adapta perfeitamente do celular ao computador, com controles que respondem a toque, mouse ou teclado."
+  },
+  "reviews": {
+    "eyebrow": "Jogadores na estrada", "title": "O que o bando está dizendo",
+    "subtitle": "Doze jogadores, doze países, uma galinha fujona.",
+    "items": [
+      { "name": "Marta Kowalska", "location": "Cracóvia, Polônia", "stars": 5, "quote": "A Rota da Montanha me fez gritar com o celular, do jeito bom. Pato Sonolento é uma praga e eu amo isso." },
+      { "name": "Diego Fernandez", "location": "Mendoza, Argentina", "stars": 5, "quote": "Abri para uma pausa de cinco minutos e levantei os olhos quarenta minutos depois. Os controles são absurdamente suaves." },
+      { "name": "Amara Okafor", "location": "Lagos, Nigéria", "stars": 4, "quote": "Mercado Agitado é um caos maravilhoso. Queria mais faixas de desafio diário, mas não estou reclamando." },
+      { "name": "Yuki Tanaka", "location": "Osaka, Japão", "stars": 5, "quote": "O estilo de arte é tão charmoso que eu capturo cada corrida. Vila Antiga ao entardecer é meu favorito." },
+      { "name": "Liam O'Connor", "location": "Cork, Irlanda", "stars": 5, "quote": "Galo Maluco aparecer bem quando acho que fiz uma corrida perfeita é a piada recorrente mais engraçada que já vi em um jogo." },
+      { "name": "Sofia Rossi", "location": "Turim, Itália", "stars": 4, "quote": "Fácil de aprender, genuinamente difícil de dominar nos mundos finais. Estrada da Floresta me tomou uma semana inteira." },
+      { "name": "Noah Bergström", "location": "Malmö, Suécia", "stars": 5, "quote": "Roda perfeitamente até no meu celular velho. Carrega na hora, sem complicação, só pular e desviar." },
+      { "name": "Priya Sharma", "location": "Jaipur, Índia", "stars": 5, "quote": "Eu e meus filhos nos revezamos tentando bater o tempo um do outro na Fazenda Ensolarada. Um caos saudável em casa." },
+      { "name": "Carlos Medina", "location": "Guadalajara, México", "stars": 4, "quote": "Porco Entregador estragou minha sequência mais vezes do que admito. Ótimo design de obstáculos, me fez rir alto de verdade." },
+      { "name": "Elin Haugen", "location": "Bergen, Noruega", "stars": 5, "quote": "Os conjuntos de penas cosméticos são um bom motivo para continuar coletando ovos mesmo depois de terminar todos os mundos." },
+      { "name": "Ben Whitfield", "location": "Bristol, Reino Unido", "stars": 5, "quote": "Parece um jogo indie de verdade, não um aplicativo qualquer. As biografias dos personagens me fizeram rir mais do que esperava." },
+      { "name": "Hana Kim", "location": "Busan, Coreia do Sul", "stars": 4, "quote": "Rota da Montanha é brutal, mas do jeito bom. Levei dezenas de tentativas e ainda volto para mais." }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Perguntas", "title": "Tudo sobre a estrada pela frente",
+    "subtitle": "Agrupadas por tema para você achar sua resposta rápido.",
+    "tabs": { "general": "Geral", "gameplay": "Jogabilidade", "account": "Conta e Dados", "technical": "Técnico", "community": "Comunidade" },
+    "general": [
+      { "q": "O que é Road Chick?", "a": "Road Chick é um jogo de arcade animado e gratuito em que você guia uma pintinha corajosa por seis mundos ilustrados, desviando de obstáculos e coletando ovos dourados pelo caminho." },
+      { "q": "Road Chick é grátis?", "a": "Sim. Road Chick é totalmente gratuito — não há gasto de dinheiro real dentro do jogo." },
+      { "q": "Preciso criar uma conta?", "a": "Não é preciso conta para jogar. Seu progresso é salvo automaticamente no seu aparelho." },
+      { "q": "Para qual faixa etária é Road Chick?", "a": "Road Chick é um jogo animado e leve, adequado para todas as idades, sem conteúdo violento ou adulto." },
+      { "q": "Quem faz Road Chick?", "a": "Road Chick é feito por uma pequena equipe independente que gosta um pouco demais de física animada e humor de quintal." },
+      { "q": "Existe uma história por trás do jogo?", "a": "Existe sim! Road Chick é a pintinha mais fraquinha do seu galinheiro, que escapa por um portão mal fechado e decide não olhar para trás. Veja a seção Sobre para a história completa." }
+    ],
+    "gameplay": [
+      { "q": "Como controlo Road Chick?", "a": "Toque para pular obstáculos e deslize para a esquerda ou direita para trocar de faixa. Esse é o esquema de controle inteiro." },
+      { "q": "Quantos mundos existem?", "a": "Seis: Fazenda Ensolarada, Mercado Agitado, Vila Antiga, Estrada Rural, Estrada da Floresta e Rota da Montanha, cada um mais difícil que o anterior." },
+      { "q": "Para que servem os ovos dourados?", "a": "Ovos dourados são colecionáveis usados para desbloquear conjuntos de penas cosméticos para Road Chick. Eles não têm valor monetário real." },
+      { "q": "Existe um desafio diário?", "a": "Sim, um traçado novo e feito à mão aparece todos os dias para quem busca um novo recorde pessoal." },
+      { "q": "Posso rejogar mundos anteriores?", "a": "Qualquer mundo desbloqueado continua disponível, então você pode voltar e aprimorar sua corrida quando quiser." },
+      { "q": "O jogo fica mais difícil com o tempo?", "a": "Cada mundo aumenta o ritmo e a complexidade, e os padrões de tráfego mudam dentro de uma mesma corrida, então nenhuma partida parece igual." },
+      { "q": "Existem confrontos com chefes?", "a": "Não há chefes tradicionais — em vez disso, personagens recorrentes como Galo Maluco aparecem como obstáculos dinâmicos e cada vez mais difíceis." },
+      { "q": "Posso pausar no meio da corrida?", "a": "Sim, um botão de pausa está sempre disponível durante a corrida para você se afastar sem perder o progresso daquela tentativa." }
+    ],
+    "account": [
+      { "q": "Meu progresso é salvo automaticamente?", "a": "Sim, o progresso é salvo localmente no seu aparelho enquanto você joga — não é preciso salvar manualmente." },
+      { "q": "Vocês vendem meus dados pessoais?", "a": "Não. Veja nossa Política de Privacidade para detalhes completos sobre quais dados limitados são coletados e como são usados." },
+      { "q": "Posso apagar meus dados?", "a": "Sim — limpar o armazenamento local do aplicativo ou desinstalar o jogo remove seu progresso salvo e suas preferências." },
+      { "q": "Road Chick precisa de conexão com a internet?", "a": "Não, o jogo principal funciona totalmente offline. A conexão com a internet só é usada para atualizações opcionais." },
+      { "q": "Existe sincronização de progresso entre aparelhos?", "a": "Atualmente não — o progresso fica armazenado no aparelho em que você está jogando." },
+      { "q": "Quais permissões o jogo pede?", "a": "Road Chick pede apenas as permissões mínimas necessárias para funcionar e salvar localmente; veja a Política de Privacidade para detalhes." }
+    ],
+    "technical": [
+      { "q": "Quais aparelhos são compatíveis?", "a": "Road Chick roda em navegadores modernos de computador e celular, e é otimizado tanto para toque quanto para mouse ou teclado." },
+      { "q": "Por que o jogo está travando no meu aparelho?", "a": "Tente fechar outras abas ou aplicativos abertos; Road Chick é feito para ser leve, mas aparelhos muito antigos ainda podem sofrer lentidão." },
+      { "q": "O jogo não carrega — o que devo tentar?", "a": "Atualize a página, verifique sua conexão e confirme que seu navegador está atualizado. Se o problema continuar, entre em contato pela seção Contato." },
+      { "q": "Road Chick funciona sem uma conexão forte?", "a": "Sim, depois de carregado, o jogo principal continua rodando bem mesmo com uma conexão instável." },
+      { "q": "Quais navegadores são recomendados?", "a": "Versões recentes de qualquer navegador principal funcionam bem; navegadores antigos ou não suportados podem exibir o jogo incorretamente." },
+      { "q": "Existe uma versão de aplicativo para baixar?", "a": "A versão atual roda no navegador; qualquer versão futura de aplicativo será anunciada pelos nossos canais oficiais." }
+    ],
+    "community": [
+      { "q": "Onde posso compartilhar minhas melhores corridas?", "a": "Use os links da comunidade no rodapé para compartilhar capturas de tela e tempos com outros jogadores." },
+      { "q": "Posso sugerir novos personagens ou mundos?", "a": "Claro — envie sugestões pela seção Contato, lemos todas." },
+      { "q": "Existe como reportar um erro?", "a": "Sim, descreva o problema e o mundo em que ele aconteceu pela seção Contato para que possamos analisar." },
+      { "q": "Vocês fazem eventos da comunidade?", "a": "De vez em quando fazemos semanas temáticas de desafio diário ligadas a estações e feriados — os anúncios aparecem nos nossos canais de comunidade." },
+      { "q": "Como posso dar feedback sobre o jogo?", "a": "Adoraríamos ouvir — a seção Contato chega direto à equipe." },
+      { "q": "Road Chick está disponível no meu idioma?", "a": "Road Chick atualmente é compatível com inglês, espanhol, francês, alemão, português e chinês simplificado, detectados automaticamente pelo seu navegador." }
+    ]
+  },
+  "newsletter": {
+    "title": "Fique sabendo do próximo mundo primeiro",
+    "body": "Entre na lista do galinheiro para anúncios de novos mundos, novidades cosméticas e uma piada de galinha ruim ocasional. Sem spam, cancele quando quiser.",
+    "placeholder": "voce@exemplo.com",
+    "cta": "Entrar no Galinheiro",
+    "note": "Ao entrar, você concorda em receber e-mails ocasionais de Road Chick. Veja nossa Política de Privacidade para detalhes.",
+    "success": "Prontinho! Fique de olho na caixa de entrada para a próxima novidade."
+  },
+  "footer": {
+    "tagline": "Uma corrida animada e gratuita por seis mundos ilustrados à mão. Pule, desvie e veja até onde uma pintinha corajosa pode chegar.",
+    "explore": "Explorar", "legal": "Legal", "connect": "Conectar",
+    "privacy": "Política de Privacidade", "terms": "Termos de Serviço", "cookies": "Política de Cookies",
+    "contact": "Contato", "rights": "Todos os direitos reservados."
+  },
+  "contact": {
+    "eyebrow": "Diga oi", "title": "Perguntas, ideias, erros",
+    "subtitle": "Lemos toda mensagem — para suporte, feedback ou só para falar sobre a mitologia do quintal, entre em contato abaixo.",
+    "email_label": "Escreva para", "response_note": "Costumamos responder em até dois dias úteis."
+  },
+  "notfound": {
+    "title": "Essa estrada não vai a lugar nenhum", "body": "Parece que Road Chick pegou o caminho errado. A página que você procura se perdeu do mapa.",
+    "cta": "Voltar para a fazenda"
+  },
+  "privacy_page": {
+    "meta_title": "Política de Privacidade — Chick on Road",
+    "meta_desc": "Como Chick on Road coleta, usa e protege informações enquanto você joga.",
+    "updated": "Última atualização: 22 de julho de 2026",
+    "h1": "Política de Privacidade",
+    "intro": "Esta Política de Privacidade explica quais informações Chick on Road coleta enquanto você joga, como são usadas e quais escolhas estão disponíveis para você. Chick on Road é um jogo de arcade animado e gratuito, sem qualquer transação em dinheiro real.",
+    "h2_1": "1. Informações que coletamos",
+    "p1_1": "Chick on Road foi projetado para funcionar sem exigir uma conta. O jogo armazena seu progresso, cosméticos desbloqueados e configurações localmente no seu próprio aparelho, usando o armazenamento padrão do navegador. Não precisamos do seu nome, endereço ou dados de pagamento para jogar.",
+    "p1_2": "Se você optar por assinar nossa newsletter, coletamos o endereço de e-mail fornecido apenas para essa finalidade.",
+    "h2_2": "2. Como usamos as informações",
+    "li2_1": "Para salvar seu progresso e preferências do jogo no seu aparelho.",
+    "li2_2": "Para enviar novidades por e-mail caso você tenha optado por recebê-las, como anúncios de novos mundos.",
+    "li2_3": "Para entender padrões de uso agregados e anônimos que nos ajudem a melhorar o jogo.",
+    "h2_3": "3. O que não fazemos",
+    "p3": "Não vendemos dados pessoais a terceiros. Não incluímos compras com dinheiro real, apostas, nem qualquer mecanismo que converta colecionáveis do jogo em dinheiro real.",
+    "h2_4": "4. Cookies e armazenamento local",
+    "p4": "Chick on Road usa o armazenamento local do aparelho para salvar o progresso e o idioma selecionado, e pode usar cookies mínimos para o funcionamento básico do site. Veja nossa <a href=\"cookies.html\">Política de Cookies</a> para mais detalhes.",
+    "h2_5": "5. Retenção e exclusão de dados",
+    "p5": "O progresso salvo localmente permanece no seu aparelho até que você limpe o armazenamento do navegador ou desinstale o jogo. Assinantes da newsletter podem cancelar a assinatura a qualquer momento pelo link presente em qualquer e-mail enviado.",
+    "h2_6": "6. Privacidade de crianças",
+    "p6": "Chick on Road é adequado para o público em geral e não coleta conscientemente informações pessoais de crianças além do necessário para o funcionamento básico do jogo descrito acima.",
+    "h2_7": "7. Alterações nesta política",
+    "p7": "Podemos atualizar esta Política de Privacidade periodicamente. Mudanças relevantes serão refletidas pela atualização da data no topo desta página.",
+    "h2_8": "8. Fale conosco",
+    "p8": "Dúvidas sobre esta política podem ser enviadas para <a href=\"mailto:hello@chickonroad-game.example\">hello@chickonroad-game.example</a>."
+  },
+  "terms_page": {
+    "meta_title": "Termos de Serviço — Chick on Road",
+    "meta_desc": "Os termos que se aplicam ao jogar Chick on Road.",
+    "updated": "Última atualização: 22 de julho de 2026",
+    "h1": "Termos de Serviço",
+    "intro": "Estes Termos de Serviço regem o uso de Chick on Road (o \"Jogo\"). Ao jogar, você concorda com estes termos.",
+    "h2_1": "1. O Jogo",
+    "p1": "Chick on Road é um jogo de arcade animado e gratuito, fornecido para fins de entretenimento. Não contém apostas em dinheiro real, moeda de jogo comprável conversível em dinheiro, nem qualquer mecanismo de sorte vinculado a prêmios monetários.",
+    "h2_2": "2. Uso aceitável",
+    "li2_1": "Você concorda em não tentar fazer engenharia reversa, perturbar ou interferir no funcionamento normal do Jogo.",
+    "li2_2": "Você concorda em não usar o Jogo para qualquer finalidade ilícita.",
+    "li2_3": "Os recursos de comunidade, quando disponíveis, devem ser usados com respeito pelos demais jogadores.",
+    "h2_3": "3. Propriedade intelectual",
+    "p3": "Todos os personagens, artes, nomes e demais elementos criativos de Chick on Road são obras originais. Você não pode reproduzir, redistribuir ou criar produtos comerciais derivados desses elementos sem permissão.",
+    "h2_4": "4. Sem garantia",
+    "p4": "O Jogo é fornecido \"como está\", sem garantias de qualquer tipo. Não garantimos funcionamento ininterrupto ou livre de erros.",
+    "h2_5": "5. Limitação de responsabilidade",
+    "p5": "Na máxima extensão permitida por lei, Chick on Road e seus criadores não serão responsáveis por qualquer perda indireta ou consequente decorrente do uso do Jogo.",
+    "h2_6": "6. Alterações no Jogo ou nos Termos",
+    "p6": "Podemos atualizar o Jogo ou estes Termos a qualquer momento. O uso continuado após a entrada em vigor das alterações constitui aceitação dos Termos revisados.",
+    "h2_7": "7. Lei aplicável",
+    "p7": "Estes Termos são regidos pelos princípios gerais do direito do consumidor aplicáveis à sua jurisdição de residência, sem prejuízo de quaisquer direitos locais obrigatórios do consumidor.",
+    "h2_8": "8. Contato",
+    "p8": "Dúvidas sobre estes Termos podem ser enviadas para <a href=\"mailto:hello@chickonroad-game.example\">hello@chickonroad-game.example</a>."
+  },
+  "cookies_page": {
+    "meta_title": "Política de Cookies — Chick on Road",
+    "meta_desc": "Como Chick on Road usa cookies e armazenamento local.",
+    "updated": "Última atualização: 22 de julho de 2026",
+    "h1": "Política de Cookies",
+    "intro": "Esta página explica como Chick on Road usa cookies e armazenamento local semelhante do navegador.",
+    "h2_1": "1. O que usamos",
+    "li1_1": "<strong>Armazenamento local:</strong> salva seu progresso no jogo, cosméticos desbloqueados e o idioma de exibição selecionado diretamente no seu aparelho.",
+    "li1_2": "<strong>Cookies essenciais:</strong> arquivos pequenos e estritamente necessários que permitem o funcionamento correto do site, como lembrar preferências básicas de exibição.",
+    "h2_2": "2. O que não usamos",
+    "p2": "Chick on Road não usa cookies de publicidade de terceiros nem de rastreamento entre sites.",
+    "h2_3": "3. Gerenciando o armazenamento",
+    "p3": "Você pode limpar o armazenamento local e os cookies a qualquer momento pelas configurações do seu navegador. Isso vai redefinir seu progresso salvo e sua preferência de idioma.",
+    "h2_4": "4. Alterações",
+    "p4": "Podemos atualizar esta Política de Cookies ocasionalmente; a data no topo desta página reflete a revisão mais recente.",
+    "h2_5": "5. Contato",
+    "p5": "Dúvidas podem ser enviadas para <a href=\"mailto:hello@chickonroad-game.example\">hello@chickonroad-game.example</a>."
+  }
+}

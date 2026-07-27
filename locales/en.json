@@ -1,0 +1,255 @@
+{
+  "meta": { "short": "EN", "name": "English" },
+  "nav": {
+    "home": "Home", "about": "About", "gameplay": "Gameplay", "features": "Features",
+    "gallery": "Gallery", "characters": "Characters", "locations": "Locations",
+    "faq": "FAQ", "reviews": "Reviews", "contact": "Contact", "cta": "Play Now"
+  },
+  "hero": {
+    "eyebrow": "A free cartoon road-runner",
+    "title_pre": "One brave chick.", "title_em": "One long road.", "title_post": "",
+    "subtitle": "Dash, dodge and hop your way across six sun-baked, sign-stacked worlds as Road Chick — collecting golden eggs and dodging tractors, ducks and the occasional runaway wheelbarrow.",
+    "cta_primary": "Start Running", "cta_secondary": "Watch Gameplay",
+    "stat1_num": "6", "stat1_label": "Worlds to run",
+    "stat2_num": "12+", "stat2_label": "Feathers of fun",
+    "stat3_num": "0", "stat3_label": "Cost to play"
+  },
+  "about": {
+    "eyebrow": "The story", "title": "Meet the bravest bird on the road",
+    "subtitle": "Road Chick began as the runt of the coop who refused to sit still. Now she sprints through farms, markets and mountains chasing one thing: the next golden egg over the horizon.",
+    "row1_title": "A coop with big dreams",
+    "row1_body": "Every morning, Road Chick watches the delivery trucks roll by and dreams of what's past the fence. One loose gate later, she's off — and she's not looking back.",
+    "row1_li1": "Handcrafted cartoon world, no two roads alike",
+    "row1_li2": "A colourful cast of neighbours, rivals and helpers",
+    "row1_li3": "Built for quick, silly, feel-good sessions",
+    "row2_title": "Golden eggs, funny physics",
+    "row2_body": "Road Chick wobbles, tumbles and flaps her way past obstacles with deliberately goofy, squash-and-stretch animation — because falling over should always be funny.",
+    "row2_li1": "Bouncy, exaggerated cartoon movement",
+    "row2_li2": "Golden eggs hidden down every side path",
+    "row2_li3": "New surprises the further you dash"
+  },
+  "gameplay": {
+    "eyebrow": "How it plays", "title": "Simple to pick up, hard to put down",
+    "subtitle": "One thumb, one chick, endless road. Road Chick is built for short, snackable sessions that somehow always turn into five more.",
+    "row1_title": "Tap, hop, swerve",
+    "row1_body": "A single tap makes Road Chick hop; swipe left or right to swerve between lanes. That's the whole rulebook — everything else is timing and nerve.",
+    "row1_li1": "One-thumb controls tuned for phones and tablets",
+    "row1_li2": "Rhythms that speed up the further you travel",
+    "row1_li3": "Instant restarts — no loading, no waiting",
+    "row2_title": "Roads that keep you guessing",
+    "row2_body": "Every lane is hand-arranged, not randomly shuffled, so each world has its own personality — from lazy farm lanes to the chaos of the mountain switchbacks.",
+    "row2_li1": "Six distinct worlds with escalating difficulty",
+    "row2_li2": "Daily challenge lane with a fresh layout each day",
+    "row2_li3": "Cosmetic feather sets to unlock as you play"
+  },
+  "features": {
+    "eyebrow": "Why folks keep coming back", "title": "Twelve reasons to hit the road",
+    "subtitle": "Every feature is built around one idea: a game you can pick up for thirty seconds or thirty minutes and always walk away smiling.",
+    "items": [
+      { "tag": "01", "title": "Quick Sessions", "body": "Every run fits in a coffee break — start, dash, done." },
+      { "tag": "02", "title": "Easy Controls", "body": "One thumb, two moves: hop and swerve. Nothing else to learn." },
+      { "tag": "03", "title": "Funny Physics", "body": "Exaggerated tumbles and squashy landings, tuned purely for laughs." },
+      { "tag": "04", "title": "Cute Animation", "body": "Hand-timed cartoon movement in every feather and feed sack." },
+      { "tag": "05", "title": "Offline Ready", "body": "No signal on the country road? Road Chick keeps running anyway." },
+      { "tag": "06", "title": "Unique Characters", "body": "Six barnyard personalities, each with their own antics." },
+      { "tag": "07", "title": "Daily Challenges", "body": "A fresh hand-built lane layout drops in every single day." },
+      { "tag": "08", "title": "Beautiful Cartoon Art", "body": "Warm, storybook-style worlds with a consistent original look." },
+      { "tag": "09", "title": "Dynamic Roads", "body": "Traffic patterns shift as you go, so no run plays the same twice." },
+      { "tag": "10", "title": "Unlockable Cosmetics", "body": "Collect golden eggs to dress Road Chick in new feather styles." },
+      { "tag": "11", "title": "Lightweight", "body": "A small download that runs smoothly on modest devices." },
+      { "tag": "12", "title": "Works Everywhere", "body": "Phone, tablet or desktop browser — pick up right where you left off." }
+    ]
+  },
+  "characters": {
+    "eyebrow": "Meet the cast", "title": "The barnyard's finest",
+    "subtitle": "Road Chick doesn't run alone — the whole yard has an opinion about her detour.",
+    "items": [
+      { "id": "road-chick", "name": "Road Chick", "role": "The Hero", "bio": "Small, fearless, and allergic to standing still. Road Chick would rather dash into the unknown than spend one more day pecking at the same patch of dirt." },
+      { "id": "crazy-rooster", "name": "Crazy Rooster", "role": "The Rival", "bio": "Convinced he was the fastest bird in the coop right up until Road Chick proved otherwise. Now he shows up on every road, determined for a rematch." },
+      { "id": "sleepy-duck", "name": "Sleepy Duck", "role": "The Obstacle", "bio": "Naps in the middle of the road, the market, the bridge — frankly, anywhere. Waddling around Sleepy Duck without waking her takes real finesse." },
+      { "id": "old-farmer", "name": "Old Farmer", "role": "The Mentor", "bio": "Has seen every hen come and go for forty years and secretly roots for the ones who make a break for it. Leaves shortcuts only the sharp-eyed will find." },
+      { "id": "delivery-pig", "name": "Delivery Pig", "role": "The Hazard", "bio": "Hauls crates from market to market at top speed and has never once looked where he's going. If a crate topples, it's landing on the road." },
+      { "id": "traffic-cat", "name": "Traffic Cat", "role": "The Wildcard", "bio": "Self-appointed road warden who directs traffic from a fence post and enforces exactly none of her own rules." }
+    ]
+  },
+  "locations": {
+    "eyebrow": "Six roads, six worlds", "title": "Where the dash takes you",
+    "subtitle": "From lazy farmland to switchback mountain roads, each world raises the stakes and mixes up the scenery.",
+    "items": [
+      { "id": "sunny-farm", "name": "Sunny Farm", "body": "Wide lanes, slow tractors and easy golden eggs — the perfect warm-up run.", "difficulty": 1, "difficultyLabel": "Difficulty 1 of 5" },
+      { "id": "busy-market", "name": "Busy Market", "body": "Crates, carts and Delivery Pig everywhere. Weave carefully or wear a vegetable.", "difficulty": 2, "difficultyLabel": "Difficulty 2 of 5" },
+      { "id": "old-village", "name": "Old Village", "body": "Narrow cobbled lanes, low archways and neighbours who really shouldn't be outside.", "difficulty": 3, "difficultyLabel": "Difficulty 3 of 5" },
+      { "id": "country-highway", "name": "Country Highway", "body": "Faster traffic, longer sightlines, and Crazy Rooster showing up right on cue.", "difficulty": 3, "difficultyLabel": "Difficulty 3 of 5" },
+      { "id": "forest-road", "name": "Forest Road", "body": "Dappled light, sudden turns and roots that seem to move when you're not looking.", "difficulty": 4, "difficultyLabel": "Difficulty 4 of 5" },
+      { "id": "mountain-route", "name": "Mountain Route", "body": "Switchbacks, thin air and the fastest road in the game. Only the boldest chicks finish this one.", "difficulty": 5, "difficultyLabel": "Difficulty 5 of 5" }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "A peek at the road", "title": "Original art, every scene",
+    "subtitle": "No stock photos, no placeholders — every scene is hand-illustrated for Road Chick's world.",
+    "captions": [
+      "Morning dash across Sunny Farm", "Weaving through Busy Market crates", "Old Village's narrow cobbled lane",
+      "Country Highway at full sprint", "Forest Road's dappled shortcuts", "Mountain Route's final switchback",
+      "Golden egg cache, hidden trailside", "Crazy Rooster mid-rematch", "Delivery Pig's crate spill"
+    ],
+    "device_eyebrow": "Same run, any screen",
+    "device_body": "Road Chick scales cleanly from phone to desktop, with controls that adapt to touch, mouse or keyboard."
+  },
+  "reviews": {
+    "eyebrow": "Players on the road", "title": "What the flock is saying",
+    "subtitle": "Twelve players, twelve countries, one runaway chicken.",
+    "items": [
+      { "name": "Marta Kowalska", "location": "Krakow, Poland", "stars": 5, "quote": "The Mountain Route had me shouting at my phone in the best possible way. Sleepy Duck is a menace and I love her." },
+      { "name": "Diego Fernandez", "location": "Mendoza, Argentina", "stars": 5, "quote": "Picked this up for a five-minute break and looked up forty minutes later. Controls are ridiculously smooth." },
+      { "name": "Amara Okafor", "location": "Lagos, Nigeria", "stars": 4, "quote": "Busy Market is chaos in the best way. Wish there were a couple more daily challenge lanes, but I'm not complaining." },
+      { "name": "Yuki Tanaka", "location": "Osaka, Japan", "stars": 5, "quote": "The art style is so charming I screenshot every run. Old Village at dusk is my favourite." },
+      { "name": "Liam O'Connor", "location": "Cork, Ireland", "stars": 5, "quote": "Crazy Rooster showing up right when I think I've got a clean run is the funniest running joke in any game I've played." },
+      { "name": "Sofia Rossi", "location": "Turin, Italy", "stars": 4, "quote": "Simple to learn, genuinely hard to master on the later worlds. Forest Road took me a solid week to clear." },
+      { "name": "Noah Bergström", "location": "Malmo, Sweden", "stars": 5, "quote": "Runs perfectly even on my old phone. Loads instantly, no fuss, just hopping and swerving." },
+      { "name": "Priya Sharma", "location": "Jaipur, India", "stars": 5, "quote": "My kids and I take turns trying to beat each other's Sunny Farm times. Wholesome chaos in the house now." },
+      { "name": "Carlos Medina", "location": "Guadalajara, Mexico", "stars": 4, "quote": "Delivery Pig ruined my streak more times than I'll admit. Great obstacle design, genuinely made me laugh out loud." },
+      { "name": "Elin Haugen", "location": "Bergen, Norway", "stars": 5, "quote": "The cosmetic feather sets are a fun reason to keep collecting eggs even after I'd cleared every world." },
+      { "name": "Ben Whitfield", "location": "Bristol, United Kingdom", "stars": 5, "quote": "Feels like a proper little indie game, not a throwaway app. The character bios made me laugh more than expected." },
+      { "name": "Hana Kim", "location": "Busan, South Korea", "stars": 4, "quote": "Mountain Route is brutal in the good way. Took me dozens of tries and I'm still coming back for more." }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Questions", "title": "Everything about the road ahead",
+    "subtitle": "Grouped by topic so you can find your answer fast.",
+    "tabs": { "general": "General", "gameplay": "Gameplay", "account": "Account & Data", "technical": "Technical", "community": "Community" },
+    "general": [
+      { "q": "What is Road Chick?", "a": "Road Chick is a free cartoon arcade game where you guide a fearless chick across six illustrated worlds, dodging obstacles and collecting golden eggs along the way." },
+      { "q": "Is Road Chick free to play?", "a": "Yes. Road Chick is completely free — there is no real-money spending inside the game." },
+      { "q": "Do I need to create an account?", "a": "No account is required to play. Your progress is saved on your device automatically." },
+      { "q": "What age group is Road Chick for?", "a": "Road Chick is a light-hearted cartoon game suitable for all ages, with no violent or mature content." },
+      { "q": "Who makes Road Chick?", "a": "Road Chick is made by a small independent team who love cartoon physics and barnyard humour a little too much." },
+      { "q": "Is there a story behind the game?", "a": "There is! Road Chick is the runt of her coop who slips through a loose gate and refuses to look back — see the About section for the full tale." }
+    ],
+    "gameplay": [
+      { "q": "How do I control Road Chick?", "a": "Tap to hop over obstacles and swipe left or right to swerve between lanes. That's the entire control scheme." },
+      { "q": "How many worlds are there?", "a": "Six: Sunny Farm, Busy Market, Old Village, Country Highway, Forest Road and Mountain Route, each harder than the last." },
+      { "q": "What do golden eggs do?", "a": "Golden eggs are collectibles used to unlock cosmetic feather sets for Road Chick. They have no real-world monetary value." },
+      { "q": "Is there a daily challenge?", "a": "Yes, a fresh hand-built lane layout appears every day for players chasing a new personal best." },
+      { "q": "Can I replay earlier worlds?", "a": "Any world you've unlocked stays available, so you can go back and polish your run any time." },
+      { "q": "Does the game get harder over time?", "a": "Each world raises the pace and complexity, and traffic patterns shift within a run so no dash feels identical." },
+      { "q": "Are there boss encounters?", "a": "There are no traditional bosses — instead, recurring characters like Crazy Rooster show up as dynamic, escalating obstacles." },
+      { "q": "Can I pause mid-run?", "a": "Yes, a pause button is always available during a run so you can step away without losing progress on that attempt." }
+    ],
+    "account": [
+      { "q": "Is my progress saved automatically?", "a": "Yes, progress saves locally on your device as you play — no manual saving required." },
+      { "q": "Do you sell my personal data?", "a": "No. Please see our Privacy Policy for full details on what limited data is collected and how it's used." },
+      { "q": "Can I delete my data?", "a": "Yes — clearing the app's local storage or uninstalling the game removes your saved progress and preferences." },
+      { "q": "Does Road Chick require an internet connection?", "a": "No, the core game works fully offline. An internet connection is only used for optional updates." },
+      { "q": "Is there cross-device progress syncing?", "a": "Not currently — progress is stored on the device you're playing on." },
+      { "q": "What permissions does the game request?", "a": "Road Chick requests only the minimum permissions needed to run and save locally; see the Privacy Policy for specifics." }
+    ],
+    "technical": [
+      { "q": "What devices are supported?", "a": "Road Chick runs in modern desktop and mobile browsers, and is optimised for both touch and mouse or keyboard input." },
+      { "q": "Why is the game lagging on my device?", "a": "Try closing other open tabs or apps; Road Chick is built to be lightweight, but very old devices may still see slowdown." },
+      { "q": "The game won't load — what should I try?", "a": "Refresh the page, check your connection, and make sure your browser is up to date. If the issue continues, contact us from the Contact section." },
+      { "q": "Does Road Chick work without a strong connection?", "a": "Yes, once loaded the core game keeps running smoothly even with an unstable connection." },
+      { "q": "Which browsers are recommended?", "a": "Recent versions of any major browser work well; older or unsupported browsers may render the game incorrectly." },
+      { "q": "Is there a downloadable app version?", "a": "The current build is browser-based; any future app version will be announced through our official channels." }
+    ],
+    "community": [
+      { "q": "Where can I share my best runs?", "a": "Use the community links in the footer to share screenshots and times with other players." },
+      { "q": "Can I suggest new characters or worlds?", "a": "Absolutely — send suggestions through the Contact section, we read every one." },
+      { "q": "Is there a way to report a bug?", "a": "Yes, please describe the issue and the world it happened in through the Contact section so we can look into it." },
+      { "q": "Do you run community events?", "a": "We occasionally run themed daily-challenge weeks tied to seasons and holidays — announcements appear on our community channels." },
+      { "q": "How can I leave feedback on the game?", "a": "We'd love to hear it — the Contact section reaches the team directly." },
+      { "q": "Is Road Chick available in my language?", "a": "Road Chick currently supports English, Spanish, French, German, Portuguese and Simplified Chinese, detected automatically from your browser." }
+    ]
+  },
+  "newsletter": {
+    "title": "Get the next world first",
+    "body": "Join the coop list for new world announcements, cosmetic drops and the occasional bad chicken pun. No spam, unsubscribe any time.",
+    "placeholder": "you@example.com",
+    "cta": "Join the Coop",
+    "note": "By joining you agree to receive occasional emails from Road Chick. See our Privacy Policy for details.",
+    "success": "You're in! Watch your inbox for the next update."
+  },
+  "footer": {
+    "tagline": "A free cartoon dash across six hand-illustrated worlds. Hop, swerve, and see how far one brave chick can go.",
+    "explore": "Explore", "legal": "Legal", "connect": "Connect",
+    "privacy": "Privacy Policy", "terms": "Terms of Service", "cookies": "Cookie Policy",
+    "contact": "Contact", "rights": "All rights reserved."
+  },
+  "contact": {
+    "eyebrow": "Say hello", "title": "Questions, ideas, bug reports",
+    "subtitle": "We read every message — for support, feedback or just to talk barnyard lore, reach out below.",
+    "email_label": "Email us at", "response_note": "We typically reply within two business days."
+  },
+  "notfound": {
+    "title": "This road doesn't go anywhere", "body": "Looks like Road Chick took a wrong turn. The page you're looking for has wandered off the map.",
+    "cta": "Back to the farm"
+  },
+  "privacy_page": {
+    "meta_title": "Privacy Policy — Chick on Road",
+    "meta_desc": "How Chick on Road collects, uses and protects information when you play.",
+    "updated": "Last updated: 22 July 2026",
+    "h1": "Privacy Policy",
+    "intro": "This Privacy Policy explains what information Chick on Road collects when you play, how it is used, and the choices available to you. Chick on Road is a free cartoon arcade game with no real-money transactions of any kind.",
+    "h2_1": "1. Information we collect",
+    "p1_1": "Chick on Road is designed to run without requiring an account. The game stores your progress, unlocked cosmetics and settings locally on your own device using standard browser storage. We do not require your name, address, or payment details to play.",
+    "p1_2": "If you choose to join our newsletter, we collect the email address you provide for that sole purpose.",
+    "h2_2": "2. How we use information",
+    "li2_1": "To save your in-game progress and preferences on your device.",
+    "li2_2": "To send newsletter updates if you have opted in, such as new world announcements.",
+    "li2_3": "To understand aggregate, anonymised usage patterns so we can improve the game.",
+    "h2_3": "3. What we don't do",
+    "p3": "We do not sell personal data to third parties. We do not include real-money purchases, wagering, or any mechanic that converts in-game collectibles into real-world currency.",
+    "h2_4": "4. Cookies and local storage",
+    "p4": "Chick on Road uses local device storage to save progress and your selected language, and may use minimal cookies for basic site functionality. See our <a href=\"cookies.html\">Cookie Policy</a> for details.",
+    "h2_5": "5. Data retention and deletion",
+    "p5": "Locally stored progress remains on your device until you clear your browser storage or uninstall the game. Newsletter subscribers can unsubscribe at any time using the link in any email we send.",
+    "h2_6": "6. Children's privacy",
+    "p6": "Chick on Road is suitable for a general audience and does not knowingly collect personal information from children beyond what is necessary for basic gameplay functionality described above.",
+    "h2_7": "7. Changes to this policy",
+    "p7": "We may update this Privacy Policy from time to time. Material changes will be reflected by updating the date at the top of this page.",
+    "h2_8": "8. Contact us",
+    "p8": "Questions about this policy can be sent to <a href=\"mailto:hello@chickonroad-game.example\">hello@chickonroad-game.example</a>."
+  },
+  "terms_page": {
+    "meta_title": "Terms of Service — Chick on Road",
+    "meta_desc": "The terms that apply when you play Chick on Road.",
+    "updated": "Last updated: 22 July 2026",
+    "h1": "Terms of Service",
+    "intro": "These Terms of Service govern your use of Chick on Road (the \"Game\"). By playing, you agree to these terms.",
+    "h2_1": "1. The Game",
+    "p1": "Chick on Road is a free cartoon arcade game provided for entertainment purposes. It contains no real-money wagering, no purchasable in-game currency convertible to cash, and no chance-based mechanic tied to monetary prizes.",
+    "h2_2": "2. Acceptable use",
+    "li2_1": "You agree not to attempt to reverse engineer, disrupt, or interfere with the Game's normal operation.",
+    "li2_2": "You agree not to use the Game for any unlawful purpose.",
+    "li2_3": "Community features, where available, should be used respectfully towards other players.",
+    "h2_3": "3. Intellectual property",
+    "p3": "All characters, artwork, names, and other creative assets in Chick on Road are original works. You may not reproduce, redistribute, or create derivative commercial products from these assets without permission.",
+    "h2_4": "4. No warranty",
+    "p4": "The Game is provided \"as is\" without warranties of any kind. We do not guarantee uninterrupted or error-free operation.",
+    "h2_5": "5. Limitation of liability",
+    "p5": "To the fullest extent permitted by law, Chick on Road and its creators are not liable for any indirect or consequential loss arising from use of the Game.",
+    "h2_6": "6. Changes to the Game or Terms",
+    "p6": "We may update the Game or these Terms at any time. Continued use after changes take effect constitutes acceptance of the revised Terms.",
+    "h2_7": "7. Governing law",
+    "p7": "These Terms are governed by general principles of consumer protection law applicable in your jurisdiction of residence, without prejudice to any mandatory local consumer rights.",
+    "h2_8": "8. Contact",
+    "p8": "Questions about these Terms can be sent to <a href=\"mailto:hello@chickonroad-game.example\">hello@chickonroad-game.example</a>."
+  },
+  "cookies_page": {
+    "meta_title": "Cookie Policy — Chick on Road",
+    "meta_desc": "How Chick on Road uses cookies and local storage.",
+    "updated": "Last updated: 22 July 2026",
+    "h1": "Cookie Policy",
+    "intro": "This page explains how Chick on Road uses cookies and similar local browser storage.",
+    "h2_1": "1. What we use",
+    "li1_1": "<strong>Local storage:</strong> saves your in-game progress, unlocked cosmetics, and your selected display language directly on your device.",
+    "li1_2": "<strong>Essential cookies:</strong> small, strictly necessary files that let the site function correctly, such as remembering basic display preferences.",
+    "h2_2": "2. What we don't use",
+    "p2": "Chick on Road does not use third-party advertising or cross-site tracking cookies.",
+    "h2_3": "3. Managing storage",
+    "p3": "You can clear local storage and cookies at any time through your browser settings. Doing so will reset your saved progress and language preference.",
+    "h2_4": "4. Changes",
+    "p4": "We may update this Cookie Policy occasionally; the date at the top of this page reflects the latest revision.",
+    "h2_5": "5. Contact",
+    "p5": "Questions can be sent to <a href=\"mailto:hello@chickonroad-game.example\">hello@chickonroad-game.example</a>."
+  }
+}

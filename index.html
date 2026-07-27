@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chick on Road — A Free Cartoon Arcade Runner</title>
+<meta name="description" content="Chick on Road is a free cartoon arcade game where a fearless chick dashes across six illustrated worlds, dodging obstacles and collecting golden eggs.">
+<link rel="canonical" href="https://www.chickonroad-game.example/">
+<meta name="theme-color" content="#211710">
+<link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+<link rel="apple-touch-icon" href="assets/icons/favicon.svg">
+<link rel="manifest" href="manifest.json">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chick on Road — A Free Cartoon Arcade Runner">
+<meta property="og:description" content="Dash, dodge and hop across six illustrated worlds as Chick on Road, collecting golden eggs along the way.">
+<meta property="og:url" content="https://www.chickonroad-game.example/">
+<meta property="og:site_name" content="Chick on Road">
+<meta property="og:image" content="https://www.chickonroad-game.example/assets/icons/favicon.svg">
+<meta property="og:locale" content="en_US">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chick on Road — A Free Cartoon Arcade Runner">
+<meta name="twitter:description" content="A free cartoon arcade game: dash across six illustrated worlds collecting golden eggs.">
+
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Chick on Road",
+  "url": "https://www.chickonroad-game.example/",
+  "logo": "https://www.chickonroad-game.example/assets/icons/favicon.svg",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Chick on Road",
+  "genre": "Arcade",
+  "gamePlatform": ["Web Browser"],
+  "applicationCategory": "Game",
+  "description": "A free cartoon arcade game where a fearless chick dashes across six illustrated worlds, dodging obstacles and collecting golden eggs.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.chickonroad-game.example/" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="34" r="19" fill="#f0a93b"/>
+        <path d="M32 12c-6-8-19-8-23 2 8-3 16-1 23 2Z" fill="#d9502e"/>
+        <circle cx="25" cy="31" r="3" fill="#211710"/>
+        <circle cx="39" cy="31" r="3" fill="#211710"/>
+        <path d="M28 40 L36 40 L32 46Z" fill="#d9502e"/>
+      </svg>
+      <span class="brand-word">Chick <b>on Road</b></span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#home" data-i18n="nav.home">Home</a></li>
+      <li><a href="#about" data-i18n="nav.about">About</a></li>
+      <li><a href="#gameplay" data-i18n="nav.gameplay">Gameplay</a></li>
+      <li><a href="#features" data-i18n="nav.features">Features</a></li>
+      <li><a href="#gallery" data-i18n="nav.gallery">Gallery</a></li>
+      <li><a href="#characters" data-i18n="nav.characters">Characters</a></li>
+      <li><a href="#locations" data-i18n="nav.locations">Locations</a></li>
+      <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+      <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+      <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <div class="lang-switch">
+        <button class="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Change language">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9Z" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span data-lang-current>EN</span>
+        </button>
+        <div class="lang-menu" role="menu">
+          <button role="menuitemradio" data-lang="en" aria-checked="true">English</button>
+          <button role="menuitemradio" data-lang="es" aria-checked="false">Español</button>
+          <button role="menuitemradio" data-lang="fr" aria-checked="false">Français</button>
+          <button role="menuitemradio" data-lang="de" aria-checked="false">Deutsch</button>
+          <button role="menuitemradio" data-lang="pt" aria-checked="false">Português</button>
+          <button role="menuitemradio" data-lang="zh" aria-checked="false">简体中文</button>
+        </div>
+      </div>
+      <a class="btn btn-primary" style="padding:.6em 1.3em .6em 1.5em; font-size:.85rem;" href="#gameplay" data-i18n="nav.cta">Play Now</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container">
+    <div>
+      <span class="tag tag--gold hero-eyebrow" data-i18n="hero.eyebrow">A free cartoon road-runner</span>
+      <h1><span data-i18n="hero.title_pre">One brave chick.</span><br><em data-i18n="hero.title_em">One long road.</em></h1>
+      <p class="hero-sub" data-i18n="hero.subtitle">Dash, dodge and hop your way across six sun-baked, sign-stacked worlds.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#gameplay" data-i18n="hero.cta_primary">Start Running</a>
+        <a class="btn btn-secondary" href="#gallery" data-i18n="hero.cta_secondary">Watch Gameplay</a>
+      </div>
+      <div class="stat-row">
+        <div class="stat"><b data-i18n="hero.stat1_num">6</b><span data-i18n="hero.stat1_label">Worlds to run</span></div>
+        <div class="stat"><b data-i18n="hero.stat2_num">12+</b><span data-i18n="hero.stat2_label">Feathers of fun</span></div>
+        <div class="stat"><b data-i18n="hero.stat3_num">0</b><span data-i18n="hero.stat3_label">Cost to play</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <svg viewBox="0 0 520 460" role="img" aria-label="Road Chick dashing down a country road past a wooden signpost">
+        <ellipse cx="260" cy="430" rx="220" ry="18" fill="#000" opacity=".22"/>
+        <rect x="0" y="300" width="520" height="140" fill="#4a2c17"/>
+        <rect x="0" y="330" width="520" height="10" fill="#e9c468" opacity=".55"/>
+        <rect x="0" y="0" width="520" height="300" fill="#2b1e14"/>
+        <circle cx="420" cy="70" r="60" fill="#f0a93b" opacity=".15"/>
+        <path class="floaty" d="M60 260 L80 150 L60 150 L60 120 L110 120 L110 150 L90 150 L70 260Z" fill="#6b4226"/>
+        <rect class="floaty delay1" x="20" y="90" width="90" height="34" rx="4" fill="#d9502e"/>
+        <text x="65" y="112" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#fbf3e4">EGGS &gt;</text>
+        <g class="floaty delay2" transform="translate(230,130)">
+          <ellipse cx="90" cy="248" rx="80" ry="14" fill="#000" opacity=".18"/>
+          <path d="M50 200 L60 170 L40 168 Z" fill="#cf8b23"/>
+          <path d="M130 200 L120 170 L140 168 Z" fill="#cf8b23"/>
+          <circle cx="90" cy="140" r="66" fill="#f0a93b"/>
+          <path d="M24 140a66 66 0 0 1 132 0c0 20-9 29-9 29H33s-9-9-9-29Z" fill="#f0a93b"/>
+          <path d="M90 84 L80 108 L100 108 Z" fill="#d9502e"/>
+          <circle cx="66" cy="140" r="9" fill="#211710"/>
+          <circle cx="114" cy="140" r="9" fill="#211710"/>
+          <circle cx="69" cy="137" r="2.6" fill="#fff"/>
+          <circle cx="117" cy="137" r="2.6" fill="#fff"/>
+          <path d="M78 160 L102 160 L90 172 Z" fill="#d9502e"/>
+          <path d="M90 70c-7-12-26-14-33-4 12-2 24 0 33 4Z" fill="#d9502e"/>
+          <path d="M95 70c9-11 28-11 35 0-12-4-25-3-35 0Z" fill="#d9502e"/>
+        </g>
+        <circle class="floaty" cx="380" cy="180" r="10" fill="#f0a93b"/>
+        <circle class="floaty delay1" cx="410" cy="230" r="7" fill="#e9c468"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag tag--outline" data-i18n="about.eyebrow">The story</span>
+      <div class="divider-eggs" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#d9502e"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="about.title">Meet the bravest bird on the road</h2>
+      <p data-i18n="about.subtitle">Road Chick began as the runt of the coop who refused to sit still.</p>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-row-copy">
+        <span class="tag tag--tomato">01</span>
+        <h3 data-i18n="about.row1_title">A coop with big dreams</h3>
+        <p data-i18n="about.row1_body">Every morning, Road Chick watches the delivery trucks roll by.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="about.row1_li1">Handcrafted cartoon world</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="about.row1_li2">A colourful cast of neighbours</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="about.row1_li3">Built for quick, feel-good sessions</span></li>
+        </ul>
+      </div>
+      <div class="feature-row-art">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of the farm gate Road Chick escapes through">
+          <rect x="0" y="180" width="400" height="120" fill="#e9c468"/>
+          <rect x="0" y="0" width="400" height="180" fill="#fbf3e4"/>
+          <rect x="30" y="120" width="16" height="90" fill="#6b4226"/>
+          <rect x="330" y="120" width="16" height="90" fill="#6b4226"/>
+          <rect x="30" y="130" width="316" height="10" fill="#6b4226"/>
+          <rect x="30" y="170" width="316" height="10" fill="#6b4226"/>
+          <path d="M180 220c0-30 40-30 40 0" stroke="#211710" stroke-width="4" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+          <circle cx="130" cy="235" r="24" fill="#f0a93b"/>
+          <path d="M114 235a16 16 0 0 1 32 0c0 5-2 7-2 7h-28s-2-2-2-7Z" fill="#f0a93b"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-row-copy">
+        <span class="tag tag--tomato">02</span>
+        <h3 data-i18n="about.row2_title">Golden eggs, funny physics</h3>
+        <p data-i18n="about.row2_body">Road Chick wobbles, tumbles and flaps her way past obstacles.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="about.row2_li1">Bouncy, exaggerated movement</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="about.row2_li2">Golden eggs on every side path</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="about.row2_li3">New surprises the further you dash</span></li>
+        </ul>
+      </div>
+      <div class="feature-row-art">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of scattered golden eggs along a path">
+          <rect x="0" y="0" width="400" height="300" fill="#fbf3e4"/>
+          <path d="M0 220 C100 190 300 250 400 210 L400 300 L0 300Z" fill="#6e8f4e" opacity=".4"/>
+          <ellipse cx="90" cy="230" rx="20" ry="26" fill="#f0a93b"/>
+          <ellipse cx="150" cy="255" rx="16" ry="21" fill="#e9c468"/>
+          <ellipse cx="230" cy="220" rx="22" ry="28" fill="#f0a93b"/>
+          <ellipse cx="300" cy="250" rx="15" ry="19" fill="#e9c468"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GAMEPLAY -->
+<section class="section section--wood" id="gameplay">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag tag--gold" data-i18n="gameplay.eyebrow">How it plays</span>
+      <div class="divider-eggs" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#e9c468"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="gameplay.title">Simple to pick up, hard to put down</h2>
+      <p data-i18n="gameplay.subtitle">One thumb, one chick, endless road.</p>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-row-copy">
+        <span class="tag tag--outline" style="--tag-fg:#fbf3e4; box-shadow:inset 0 0 0 2px #fbf3e4;">01</span>
+        <h3 data-i18n="gameplay.row1_title">Tap, hop, swerve</h3>
+        <p data-i18n="gameplay.row1_body">A single tap makes Road Chick hop.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="gameplay.row1_li1">One-thumb controls</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="gameplay.row1_li2">Rhythms that speed up</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="gameplay.row1_li3">Instant restarts</span></li>
+        </ul>
+      </div>
+      <div class="feature-row-art">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of lane markers on a road representing swerve controls">
+          <rect width="400" height="300" fill="#211710"/>
+          <rect x="0" y="120" width="400" height="60" fill="#2b1e14"/>
+          <rect x="20" y="145" width="40" height="10" fill="#e9c468"/>
+          <rect x="100" y="145" width="40" height="10" fill="#e9c468"/>
+          <rect x="180" y="145" width="40" height="10" fill="#e9c468"/>
+          <rect x="260" y="145" width="40" height="10" fill="#e9c468"/>
+          <rect x="340" y="145" width="40" height="10" fill="#e9c468"/>
+          <path d="M180 90 l20 20 l-20 20 M220 90 l-20 20 l20 20" stroke="#f0a93b" stroke-width="5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="feature-row reverse">
+      <div class="feature-row-copy">
+        <span class="tag tag--outline" style="--tag-fg:#fbf3e4; box-shadow:inset 0 0 0 2px #fbf3e4;">02</span>
+        <h3 data-i18n="gameplay.row2_title">Roads that keep you guessing</h3>
+        <p data-i18n="gameplay.row2_body">Every lane is hand-arranged, not randomly shuffled.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="gameplay.row2_li1">Six distinct worlds</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="gameplay.row2_li2">Daily challenge lane</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="gameplay.row2_li3">Cosmetic feather sets to unlock</span></li>
+        </ul>
+      </div>
+      <div class="feature-row-art">
+        <svg viewBox="0 0 400 300" role="img" aria-label="Illustration of a winding mountain road">
+          <rect width="400" height="300" fill="#211710"/>
+          <path d="M40 260 C120 220 60 180 160 150 C240 125 200 90 320 60" stroke="#4a2c17" stroke-width="46" fill="none" stroke-linecap="round"/>
+          <path d="M40 260 C120 220 60 180 160 150 C240 125 200 90 320 60" stroke="#e9c468" stroke-width="4" fill="none" stroke-dasharray="10 14" stroke-linecap="round" opacity=".6"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head center">
+      <span class="tag tag--tomato" data-i18n="features.eyebrow">Why folks keep coming back</span>
+      <div class="divider-eggs" style="justify-content:center;" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#d9502e"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="features.title">Twelve reasons to hit the road</h2>
+      <p data-i18n="features.subtitle">Every feature is built around one idea.</p>
+    </div>
+    <div class="feature-grid" data-i18n-repeat="features.items" data-template="features"></div>
+  </div>
+</section>
+
+<!-- CHARACTERS -->
+<section class="section section--dark" id="characters">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag tag--gold" data-i18n="characters.eyebrow">Meet the cast</span>
+      <div class="divider-eggs" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#e9c468"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="characters.title">The barnyard's finest</h2>
+      <p data-i18n="characters.subtitle">Road Chick doesn't run alone.</p>
+    </div>
+    <div class="char-grid" data-i18n-repeat="characters.items" data-template="characters"></div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="section" id="locations">
+  <div class="container">
+    <div class="section-head center">
+      <span class="tag tag--outline" data-i18n="locations.eyebrow">Six roads, six worlds</span>
+      <div class="divider-eggs" style="justify-content:center;" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#6b4226"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="locations.title">Where the dash takes you</h2>
+      <p data-i18n="locations.subtitle">From lazy farmland to switchback mountain roads.</p>
+    </div>
+    <div class="road-path">
+      <div class="loc-scroller" data-i18n-repeat="locations.items" data-template="locations"></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section--wood" id="gallery">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag tag--gold" data-i18n="gallery.eyebrow">A peek at the road</span>
+      <div class="divider-eggs" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#e9c468"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="gallery.title">Original art, every scene</h2>
+      <p data-i18n="gallery.subtitle">No stock photos, no placeholders.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#e9c468"/><rect y="150" width="300" height="75" fill="#f0a93b"/><circle cx="230" cy="60" r="30" fill="#fbf3e4" opacity=".5"/><rect x="40" y="120" width="18" height="60" fill="#6b4226"/></svg>
+        <figcaption data-i18n="gallery.captions.0">Morning dash across Sunny Farm</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#d9502e"/><rect x="20" y="130" width="70" height="70" fill="#6e8f4e"/><rect x="110" y="110" width="70" height="90" fill="#f0a93b"/><rect x="200" y="140" width="70" height="60" fill="#e9c468"/></svg>
+        <figcaption data-i18n="gallery.captions.1">Weaving through Busy Market crates</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#6b4226"/><rect x="30" y="90" width="90" height="110" fill="#fbf3e4"/><path d="M30 90 L75 50 L120 90Z" fill="#4a2c17"/><rect x="160" y="70" width="90" height="130" fill="#e9c468"/><path d="M160 70 L205 30 L250 70Z" fill="#4a2c17"/></svg>
+        <figcaption data-i18n="gallery.captions.2">Old Village's narrow cobbled lane</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#211710"/><rect y="90" width="300" height="45" fill="#2b1e14"/><rect x="20" y="108" width="30" height="8" fill="#e9c468"/><rect x="90" y="108" width="30" height="8" fill="#e9c468"/><rect x="160" y="108" width="30" height="8" fill="#e9c468"/><rect x="230" y="108" width="30" height="8" fill="#e9c468"/></svg>
+        <figcaption data-i18n="gallery.captions.3">Country Highway at full sprint</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#6e8f4e"/><circle cx="80" cy="70" r="50" fill="#4f6b38"/><circle cx="220" cy="90" r="60" fill="#4f6b38"/><rect x="130" y="150" width="16" height="50" fill="#6b4226"/></svg>
+        <figcaption data-i18n="gallery.captions.4">Forest Road's dappled shortcuts</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#4a2c17"/><path d="M10 210 L80 60 L140 140 L180 90 L290 210Z" fill="#6b4226"/><path d="M80 60 L100 90 L60 90Z" fill="#fbf3e4"/></svg>
+        <figcaption data-i18n="gallery.captions.5">Mountain Route's final switchback</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#fbf3e4"/><ellipse cx="150" cy="180" rx="120" ry="20" fill="#e9c468" opacity=".6"/><ellipse cx="110" cy="150" rx="26" ry="34" fill="#f0a93b"/><ellipse cx="180" cy="165" rx="20" ry="26" fill="#e9c468"/><ellipse cx="220" cy="140" rx="18" ry="23" fill="#f0a93b"/></svg>
+        <figcaption data-i18n="gallery.captions.6">Golden egg cache, hidden trailside</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#d9502e"/><path d="M100 130c-30-60 60-70 60-10 20-20 60 0 30 40Z" fill="#e9c468"/><circle cx="180" cy="150" r="50" fill="#e9c468"/></svg>
+        <figcaption data-i18n="gallery.captions.7">Crazy Rooster mid-rematch</figcaption>
+      </figure>
+      <figure class="gallery-tile" tabindex="0" role="button" aria-label="Open image">
+        <svg viewBox="0 0 300 225" aria-hidden="true"><rect width="300" height="225" fill="#6b4226"/><rect x="80" y="120" width="140" height="70" fill="#d9502e"/><circle cx="90" cy="110" r="14" fill="#6e8f4e"/><circle cx="130" cy="105" r="10" fill="#e9c468"/><circle cx="180" cy="112" r="12" fill="#f0a93b"/></svg>
+        <figcaption data-i18n="gallery.captions.8">Delivery Pig's crate spill</figcaption>
+      </figure>
+    </div>
+
+    <div class="device-row">
+      <div class="device tablet">
+        <div class="device-screen">
+          <svg viewBox="0 0 400 300" width="100%" height="100%" aria-hidden="true"><rect width="400" height="300" fill="#e9c468"/><rect y="200" width="400" height="100" fill="#f0a93b"/></svg>
+        </div>
+      </div>
+      <div class="device">
+        <div class="device-screen">
+          <svg viewBox="0 0 240 426" width="100%" height="100%" aria-hidden="true"><rect width="240" height="426" fill="#211710"/><rect y="330" width="240" height="96" fill="#2b1e14"/><circle cx="120" cy="220" r="46" fill="#f0a93b"/></svg>
+        </div>
+      </div>
+      <div class="device desktop">
+        <div class="device-screen">
+          <svg viewBox="0 0 500 313" width="100%" height="100%" aria-hidden="true"><rect width="500" height="313" fill="#d9502e"/><rect y="230" width="500" height="83" fill="#6e8f4e"/></svg>
+        </div>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:26px; max-width:52ch; margin-left:auto; margin-right:auto;">
+      <span class="tag tag--outline" style="--tag-fg:#fbf3e4; box-shadow:inset 0 0 0 2px #fbf3e4; margin-bottom:10px;" data-i18n="gallery.device_eyebrow">Same run, any screen</span><br><br>
+      <span data-i18n="gallery.device_body">Road Chick scales cleanly from phone to desktop.</span>
+    </p>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head center">
+      <span class="tag tag--tomato" data-i18n="reviews.eyebrow">Players on the road</span>
+      <div class="divider-eggs" style="justify-content:center;" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#d9502e"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="reviews.title">What the flock is saying</h2>
+      <p data-i18n="reviews.subtitle">Twelve players, twelve countries, one runaway chicken.</p>
+    </div>
+    <div class="review-grid" data-i18n-repeat="reviews.items" data-template="reviews"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--tight" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag tag--outline" data-i18n="faq.eyebrow">Questions</span>
+      <div class="divider-eggs" aria-hidden="true"><svg viewBox="0 0 24 24" fill="#6b4226"><path d="M12 2C8 2 4 10 4 15a8 8 0 0 0 16 0c0-5-4-13-8-13Z"/></svg></div>
+      <h2 data-i18n="faq.title">Everything about the road ahead</h2>
+      <p data-i18n="faq.subtitle">Grouped by topic so you can find your answer fast.</p>
+    </div>
+
+    <div class="faq-tabs" role="tablist" aria-label="FAQ categories">
+      <button class="faq-tab" role="tab" aria-selected="true" aria-controls="faq-general" data-i18n="faq.tabs.general">General</button>
+      <button class="faq-tab" role="tab" aria-selected="false" aria-controls="faq-gameplay" data-i18n="faq.tabs.gameplay">Gameplay</button>
+      <button class="faq-tab" role="tab" aria-selected="false" aria-controls="faq-account" data-i18n="faq.tabs.account">Account &amp; Data</button>
+      <button class="faq-tab" role="tab" aria-selected="false" aria-controls="faq-technical" data-i18n="faq.tabs.technical">Technical</button>
+      <button class="faq-tab" role="tab" aria-selected="false" aria-controls="faq-community" data-i18n="faq.tabs.community">Community</button>
+    </div>
+
+    <div class="faq-group active" id="faq-general" data-i18n-repeat="faq.general" data-template="faq"></div>
+    <div class="faq-group" id="faq-gameplay" data-i18n-repeat="faq.gameplay" data-template="faq"></div>
+    <div class="faq-group" id="faq-account" data-i18n-repeat="faq.account" data-template="faq"></div>
+    <div class="faq-group" id="faq-technical" data-i18n-repeat="faq.technical" data-template="faq"></div>
+    <div class="faq-group" id="faq-community" data-i18n-repeat="faq.community" data-template="faq"></div>
+  </div>
+</section>
+
+<!-- NEWSLETTER + CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="newsletter">
+      <div>
+        <h3 data-i18n="newsletter.title">Get the next world first</h3>
+        <p data-i18n="newsletter.body">Join the coop list for new world announcements.</p>
+        <p class="form-note" id="newsletter-note" data-i18n="newsletter.note">By joining you agree to receive occasional emails.</p>
+      </div>
+      <form id="newsletter-form">
+        <label class="visually-hidden" for="newsletter-email" data-i18n="newsletter.placeholder">you@example.com</label>
+        <input id="newsletter-email" type="email" required data-i18n-attr="placeholder:newsletter.placeholder" placeholder="you@example.com">
+        <button class="btn btn-dark" type="submit" data-i18n="newsletter.cta">Join the Coop</button>
+      </form>
+    </div>
+
+    <div class="section-head center" style="margin-top:90px;">
+      <span class="tag tag--tomato" data-i18n="contact.eyebrow">Say hello</span>
+      <h2 data-i18n="contact.title">Questions, ideas, bug reports</h2>
+      <p data-i18n="contact.subtitle">We read every message.</p>
+      <p><span data-i18n="contact.email_label">Email us at</span> <a href="mailto:hello@chickonroad-game.example" style="color:var(--tomato); font-weight:700;">hello@chickonroad-game.example</a></p>
+      <p style="font-size:.85rem; opacity:.7;" data-i18n="contact.response_note">We typically reply within two business days.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#home" style="margin-bottom:14px;">
+          <svg viewBox="0 0 64 64" width="34" aria-hidden="true"><circle cx="32" cy="34" r="19" fill="#f0a93b"/><path d="M32 12c-6-8-19-8-23 2 8-3 16-1 23 2Z" fill="#d9502e"/><circle cx="25" cy="31" r="3" fill="#211710"/><circle cx="39" cy="31" r="3" fill="#211710"/><path d="M28 40 L36 40 L32 46Z" fill="#d9502e"/></svg>
+          <span class="brand-word">Chick <b>on Road</b></span>
+        </a>
+        <p data-i18n="footer.tagline">A free cartoon dash across six hand-illustrated worlds.</p>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.explore">Explore</h5>
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#gameplay" data-i18n="nav.gameplay">Gameplay</a></li>
+          <li><a href="#characters" data-i18n="nav.characters">Characters</a></li>
+          <li><a href="#locations" data-i18n="nav.locations">Locations</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.legal">Legal</h5>
+        <ul>
+          <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" data-i18n="footer.terms">Terms of Service</a></li>
+          <li><a href="cookies.html" data-i18n="footer.cookies">Cookie Policy</a></li>
+          <li><a href="#contact" data-i18n="footer.contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5 data-i18n="footer.connect">Connect</h5>
+        <div class="footer-social">
+          <a href="#" aria-label="Community board"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5h16v11H8l-4 4V5Z" stroke="#f0a93b" stroke-width="1.8"/></svg></a>
+          <a href="#" aria-label="Video highlights"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="14" height="12" rx="2" stroke="#f0a93b" stroke-width="1.8"/><path d="M17 10l4-2v8l-4-2" stroke="#f0a93b" stroke-width="1.8"/></svg></a>
+          <a href="#" aria-label="Player forum"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#f0a93b" stroke-width="1.8"/><path d="M9 10h6M9 14h4" stroke="#f0a93b" stroke-width="1.8" stroke-linecap="round"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Chick on Road. <span data-i18n="footer.rights">All rights reserved.</span></span>
+      <span>Fan-made fictional universe · Not a real farm</span>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner" id="lightbox-inner"></div>
+  <button class="lightbox-close" data-close-lightbox aria-label="Close image">✕</button>
+</div>
+
+<script src="js/art.js"></script>
+<script src="js/main.js"></script>
+<script src="js/i18n.js"></script>
+<script>window.ChickI18n.init();</script>
+</body>
+</html>

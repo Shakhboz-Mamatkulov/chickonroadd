@@ -1,0 +1,12 @@
+{
+  "name": "Chick on Road",
+  "short_name": "ChickOnRoad",
+  "description": "A free cartoon arcade game where a fearless chick dashes across six illustrated worlds.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#211710",
+  "theme_color": "#211710",
+  "icons": [
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
